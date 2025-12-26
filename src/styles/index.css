@@ -1,0 +1,49 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
+  
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    @apply font-body bg-field-dark text-white antialiased;
+    min-height: 100vh;
+  }
+}
+
+@layer components {
+  .field-lines {
+    @apply fixed inset-0 pointer-events-none overflow-hidden opacity-10;
+  }
+  
+  .yard-line {
+    @apply absolute left-0 right-0 h-px bg-white;
+  }
+  
+  .yard-line::before {
+    content: '';
+    @apply absolute left-4 -top-2 w-1 h-4 bg-white;
+  }
+  
+  .yard-line::after {
+    content: '';
+    @apply absolute right-4 -top-2 w-1 h-4 bg-white;
+  }
+}
+
+@layer utilities {
+  .text-shadow-glow {
+    text-shadow: 0 0 20px rgba(255, 215, 0, 0.5);
+  }
+  
+  .glass {
+    @apply bg-white/10 backdrop-blur-md border border-white/20;
+  }
+}
+
