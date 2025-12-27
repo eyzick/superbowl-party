@@ -86,7 +86,7 @@ export function Hero({ partyDetails }: HeroProps) {
           transition={{ delay: 0.7 }}
         >
           <motion.a
-            href="#rsvp"
+            href="#countdown"
             onClick={triggerConfetti}
             className="inline-flex items-center gap-3 bg-gold-gradient text-field-dark 
                        font-bold text-lg md:text-xl px-8 py-4 rounded-full shadow-lg

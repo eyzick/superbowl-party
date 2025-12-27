@@ -46,7 +46,7 @@ export function Countdown({ targetDate }: CountdownProps) {
   ];
 
   return (
-    <section className="py-8 px-4">
+    <section id="countdown" className="py-8 px-4 scroll-mt-4">
       <motion.div
         className="max-w-2xl mx-auto text-center"
         initial={{ opacity: 0, y: 30 }}
